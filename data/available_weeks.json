@@ -2,6 +2,12 @@
   "weeks": [
     {
       "year": 2026,
+      "week": 46,
+      "fetched_at": "2026-11-17T17:15:04.382746",
+      "total_localities": null
+    },
+    {
+      "year": 2026,
       "week": 45,
       "fetched_at": "2026-11-10T15:57:52.613784",
       "total_localities": null
@@ -267,6 +273,6 @@
   ],
   "latest": {
     "year": 2026,
-    "week": 45
+    "week": 46
   }
 }

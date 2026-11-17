@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-10T15:57:52.613784",
+    "fetched_at": "2026-11-17T17:15:04.382746",
     "year": 2026,
-    "week": 45,
-    "total_localities": 1782
+    "week": 46,
+    "total_localities": 1783
   },
   "summary": {
     "diseaseOutbreaks": [],
@@ -278,25 +278,25 @@
     },
     "liceStatistics": {
       "aboveThreshold": {
-        "count": 13,
-        "percentage": 2.7777777777777777
+        "count": 15,
+        "percentage": 2.9296875
       },
       "belowThreshold": {
-        "count": 455,
-        "percentage": 97.22222222222221
+        "count": 497,
+        "percentage": 97.0703125
       },
       "belowMinimumThreshold": {
-        "count": 281,
-        "percentage": 60.04273504273504
+        "count": 331,
+        "percentage": 64.6484375
       }
     },
     "annualLiceStatistics": {
       "isFiltered": true,
       "liceStatistics": {
-        "aboveThreshold": 376
+        "aboveThreshold": 396
       },
       "filteredLiceStatistics": {
-        "aboveThreshold": 375
+        "aboveThreshold": 395
       },
       "weeklyLiceStatistics": {
         "1": {
@@ -432,13 +432,13 @@
           "aboveThreshold": 25
         },
         "45": {
-          "aboveThreshold": 13
+          "aboveThreshold": 18
         },
         "46": {
-          "aboveThreshold": 0
+          "aboveThreshold": 15
         },
         "47": {
-          "aboveThreshold": null
+          "aboveThreshold": 0
         },
         "48": {
           "aboveThreshold": null
@@ -460,34 +460,7 @@
         }
       }
     },
-    "farmedFishEscapes": [
-      {
-        "locality": {
-          "no": 31817,
-          "name": "SVARTSKJÆR",
-          "isOnLand": false
-        },
-        "species": "Laks",
-        "date": "2026-11-05T14:18:00+01:00",
-        "count": null,
-        "estimatedCount": "1-10",
-        "estimationSource": "Breeder",
-        "size": 4.714
-      },
-      {
-        "locality": {
-          "no": 11687,
-          "name": "RAMSVIK",
-          "isOnLand": false
-        },
-        "species": "Regnbueørret",
-        "date": "2026-11-05T05:20:00+01:00",
-        "count": null,
-        "estimatedCount": "1-10",
-        "estimationSource": "Breeder",
-        "size": 5.06
-      }
-    ],
+    "farmedFishEscapes": [],
     "annualEscapeStatistics": {
       "isFiltered": false,
       "escapeStatistics": {
@@ -540,7 +513,10 @@
           "count": 2
         },
         "45": {
-          "count": 2
+          "count": 1
+        },
+        "47": {
+          "count": 1
         },
         "40": {
           "count": 1
@@ -634,9 +610,6 @@
         },
         "46": {
           "count": 0
-        },
-        "47": {
-          "count": null
         },
         "48": {
           "count": null
