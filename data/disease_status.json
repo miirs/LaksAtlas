@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T05:14:35.300235+00:00",
+  "generated_at": "2026-12-08T19:55:34.006526+00:00",
   "source_note": "Accumulated from Barentswatch's weekly diseaseOutbreaks feed, which only reports newly SUSPECTED/DIAGNOSED cases per week. Localities/diseases never seen in that feed have no entry here.",
-  "weeks_scanned": 47,
+  "weeks_scanned": 48,
   "localities": {
     "33737": {
       "PANKREASSYKDOM": {

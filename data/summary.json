@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-02T05:14:35.049073",
+    "fetched_at": "2026-12-08T19:55:33.796392",
     "year": 2026,
-    "week": 48,
+    "week": 49,
     "total_localities": 1784
   },
   "summary": {
@@ -10,7 +10,7 @@
     "diseaseStatistics": [
       {
         "name": "PANKREASSYKDOM",
-        "count": 16
+        "count": 13
       },
       {
         "name": "INFEKSIOES_LAKSEANEMI",
@@ -278,25 +278,25 @@
     },
     "liceStatistics": {
       "aboveThreshold": {
-        "count": 13,
-        "percentage": 2.5540275049115913
+        "count": 16,
+        "percentage": 3.3684210526315788
       },
       "belowThreshold": {
-        "count": 496,
-        "percentage": 97.44597249508841
+        "count": 459,
+        "percentage": 96.63157894736842
       },
       "belowMinimumThreshold": {
-        "count": 337,
-        "percentage": 66.2082514734774
+        "count": 332,
+        "percentage": 69.89473684210526
       }
     },
     "annualLiceStatistics": {
       "isFiltered": true,
       "liceStatistics": {
-        "aboveThreshold": 425
+        "aboveThreshold": 441
       },
       "filteredLiceStatistics": {
-        "aboveThreshold": 424
+        "aboveThreshold": 440
       },
       "weeklyLiceStatistics": {
         "1": {
@@ -441,13 +441,13 @@
           "aboveThreshold": 14
         },
         "48": {
-          "aboveThreshold": 13
+          "aboveThreshold": 14
         },
         "49": {
-          "aboveThreshold": 1
+          "aboveThreshold": 16
         },
         "50": {
-          "aboveThreshold": null
+          "aboveThreshold": 0
         },
         "51": {
           "aboveThreshold": null
@@ -463,42 +463,42 @@
     "farmedFishEscapes": [
       {
         "locality": {
-          "no": 45129,
-          "name": "KVITHOLMEN",
+          "no": 11913,
+          "name": "KJEAHOLA",
           "isOnLand": false
         },
         "species": "Laks",
-        "date": "2026-11-29T08:05:00+01:00",
+        "date": "2026-12-03T10:05:00+01:00",
         "count": null,
         "estimatedCount": "1-10",
         "estimationSource": "Breeder",
-        "size": 2.206
+        "size": 2.044
       },
       {
         "locality": {
-          "no": 29116,
-          "name": "REIRÅKLAKKEN",
+          "no": 45178,
+          "name": "STRAUMSJØEN",
           "isOnLand": false
         },
-        "species": "Laks",
-        "date": "2026-11-28T13:15:00+01:00",
+        "species": "Torsk",
+        "date": "2026-11-30T09:00:00+01:00",
         "count": null,
-        "estimatedCount": "1-10",
+        "estimatedCount": "10-100",
         "estimationSource": "Breeder",
-        "size": 4.5
+        "size": 3.8
       },
       {
         "locality": {
-          "no": 33957,
-          "name": "HOFSØYA",
+          "no": 29557,
+          "name": "KOMAGNES",
           "isOnLand": false
         },
         "species": "Laks",
-        "date": "2026-11-23T18:51:00+01:00",
+        "date": "2026-12-04T16:00:00+01:00",
         "count": null,
         "estimatedCount": "1-10",
         "estimationSource": "Breeder",
-        "size": 2.3
+        "size": 1.33
       }
     ],
     "annualEscapeStatistics": {
@@ -514,6 +514,9 @@
           "count": 1
         },
         "44": {
+          "count": 2
+        },
+        "49": {
           "count": 3
         },
         "39": {
@@ -530,12 +533,6 @@
         },
         "48": {
           "count": 3
-        },
-        "47": {
-          "count": 5
-        },
-        "49": {
-          "count": 1
         },
         "23": {
           "count": 1
@@ -557,6 +554,9 @@
         },
         "45": {
           "count": 1
+        },
+        "47": {
+          "count": 4
         },
         "40": {
           "count": 1
@@ -658,7 +658,7 @@
           "count": 0
         },
         "50": {
-          "count": null
+          "count": 0
         },
         "51": {
           "count": null
