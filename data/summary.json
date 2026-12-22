@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-16T03:21:13.412415",
+    "fetched_at": "2026-12-22T15:27:14.661386",
     "year": 2026,
-    "week": 50,
-    "total_localities": 1784
+    "week": 51,
+    "total_localities": 1783
   },
   "summary": {
     "diseaseOutbreaks": [],
@@ -278,25 +278,25 @@
     },
     "liceStatistics": {
       "aboveThreshold": {
-        "count": 11,
-        "percentage": 2.010968921389397
+        "count": 9,
+        "percentage": 1.8108651911468814
       },
       "belowThreshold": {
-        "count": 536,
-        "percentage": 97.9890310786106
+        "count": 488,
+        "percentage": 98.18913480885311
       },
       "belowMinimumThreshold": {
-        "count": 387,
-        "percentage": 70.74954296160878
+        "count": 365,
+        "percentage": 73.44064386317908
       }
     },
     "annualLiceStatistics": {
       "isFiltered": true,
       "liceStatistics": {
-        "aboveThreshold": 452
+        "aboveThreshold": 466
       },
       "filteredLiceStatistics": {
-        "aboveThreshold": 451
+        "aboveThreshold": 465
       },
       "weeklyLiceStatistics": {
         "1": {
@@ -447,13 +447,13 @@
           "aboveThreshold": 16
         },
         "50": {
-          "aboveThreshold": 11
+          "aboveThreshold": 15
         },
         "51": {
-          "aboveThreshold": 0
+          "aboveThreshold": 9
         },
         "52": {
-          "aboveThreshold": null
+          "aboveThreshold": 1
         },
         "53": {
           "aboveThreshold": null
@@ -463,53 +463,131 @@
     "farmedFishEscapes": [
       {
         "locality": {
-          "no": 29557,
-          "name": "KOMAGNES",
+          "no": 37557,
+          "name": "DAVATLUFT",
           "isOnLand": false
         },
         "species": "Laks",
-        "date": "2026-12-08T17:20:00+01:00",
+        "date": "2026-12-17T08:33:00+01:00",
         "count": null,
         "estimatedCount": "1-10",
         "estimationSource": "Breeder",
-        "size": 1.437
+        "size": 5.8
       },
       {
         "locality": {
-          "no": 10822,
-          "name": "RIVARBUKT",
+          "no": 32977,
+          "name": "MÅREN",
           "isOnLand": false
         },
-        "species": "Laks",
-        "date": "2026-12-11T03:00:00+01:00",
+        "species": "Regnbueørret",
+        "date": "2026-12-20T16:50:00+01:00",
         "count": null,
         "estimatedCount": "1-10",
         "estimationSource": "Breeder",
-        "size": 0.415
+        "size": 3.2
+      },
+      {
+        "locality": {
+          "no": 12435,
+          "name": "GRØTTINGSØY",
+          "isOnLand": false
+        },
+        "species": "Laks",
+        "date": "2026-12-18T11:53:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 0.191
+      },
+      {
+        "locality": {
+          "no": 11559,
+          "name": "GRIMSHOLMEN",
+          "isOnLand": false
+        },
+        "species": "Laks",
+        "date": "2026-12-19T09:45:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 4.2
+      },
+      {
+        "locality": {
+          "no": 11649,
+          "name": "STOLANE",
+          "isOnLand": false
+        },
+        "species": "Regnbueørret",
+        "date": "2026-12-15T02:08:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 4.031
+      },
+      {
+        "locality": {
+          "no": 11913,
+          "name": "KJEAHOLA",
+          "isOnLand": false
+        },
+        "species": "Laks",
+        "date": "2026-12-20T10:49:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 2.148
+      },
+      {
+        "locality": {
+          "no": 26595,
+          "name": "DJUPEVIKA",
+          "isOnLand": false
+        },
+        "species": "Laks",
+        "date": "2026-12-18T21:50:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 5.2
+      },
+      {
+        "locality": {
+          "no": 29896,
+          "name": "RENNDALEN",
+          "isOnLand": false
+        },
+        "species": "Laks",
+        "date": "2026-12-19T07:43:00+01:00",
+        "count": null,
+        "estimatedCount": "1-10",
+        "estimationSource": "Breeder",
+        "size": 2.8
       }
     ],
     "annualEscapeStatistics": {
       "isFiltered": false,
       "escapeStatistics": {
-        "count": 36
+        "count": 38
       },
       "filteredEscapeStatistics": {
-        "count": 36
+        "count": 38
       },
       "weeklyEscapeStatistics": {
         "1": {
           "count": 1
         },
         "44": {
-          "count": 2
+          "count": 1
         },
         "50": {
           "count": 2
         },
-        "39": {
-          "count": 1
+        "51": {
+          "count": 8
         },
-        "42": {
+        "39": {
           "count": 1
         },
         "4": {
@@ -521,10 +599,10 @@
         "48": {
           "count": 3
         },
-        "49": {
-          "count": 2
-        },
         "23": {
+          "count": 1
+        },
+        "49": {
           "count": 1
         },
         "20": {
@@ -538,9 +616,6 @@
         },
         "27": {
           "count": 2
-        },
-        "45": {
-          "count": 1
         },
         "47": {
           "count": 3
@@ -560,13 +635,7 @@
         "17": {
           "count": 1
         },
-        "19": {
-          "count": 1
-        },
         "24": {
-          "count": 1
-        },
-        "41": {
           "count": 1
         },
         "3": {
@@ -594,6 +663,9 @@
           "count": 0
         },
         "14": {
+          "count": 0
+        },
+        "19": {
           "count": 0
         },
         "21": {
@@ -641,17 +713,23 @@
         "40": {
           "count": 0
         },
+        "41": {
+          "count": 0
+        },
+        "42": {
+          "count": 0
+        },
         "43": {
+          "count": 0
+        },
+        "45": {
           "count": 0
         },
         "46": {
           "count": 0
         },
-        "51": {
-          "count": 0
-        },
         "52": {
-          "count": null
+          "count": 0
         },
         "53": {
           "count": null
